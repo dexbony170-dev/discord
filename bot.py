@@ -1,6 +1,6 @@
 import discord
 from discord.ext import commands
-
+import os
 intents = discord.Intents.default()
 intents.message_content = True
 intents.guilds = True
@@ -60,4 +60,4 @@ async def ticketpanel(ctx):
     embed.set_thumbnail(url=ctx.guild.icon.url if ctx.guild.icon else None)
     await ctx.send(embed=embed, view=TicketButton())
 
-bot.run("MTU0MjY0OTMyOTg1MDc3NzcwMQ.GeicaP.NN_03ioQdiagjXwB1I97LGYq9h8fsS8JXC8O2s")
+bot.run(os.getenv('TOKEN'))
